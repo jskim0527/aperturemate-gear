@@ -1,0 +1,2002 @@
+{
+  "version": 1,
+  "updated": "2026-12-20",
+  "cameras": [
+    {
+      "brand": "Sony",
+      "name": "α1 II",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "α7R VI",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "α9 III",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "α7R V",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "α7 V",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "α7 IV",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "α7C II",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "α7C R",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "α7S III",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "ZV-E1",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "FX5",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "FX3",
+      "sensor": "fullFrame",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "α6700",
+      "sensor": "apsc",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "α6400",
+      "sensor": "apsc",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "ZV-E10 II",
+      "sensor": "apsc",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Sony",
+      "name": "FX30",
+      "sensor": "apsc",
+      "mount": "sonyE"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R1",
+      "sensor": "fullFrameCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R5 Mark II",
+      "sensor": "fullFrameCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R6 Mark III",
+      "sensor": "fullFrameCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R6 V",
+      "sensor": "fullFrameCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R6 Mark II",
+      "sensor": "fullFrameCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R8 Mark II",
+      "sensor": "fullFrameCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R8",
+      "sensor": "fullFrameCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R7",
+      "sensor": "apscCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R10",
+      "sensor": "apscCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R50",
+      "sensor": "apscCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R50 V",
+      "sensor": "apscCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Canon",
+      "name": "EOS R100",
+      "sensor": "apscCanon",
+      "mount": "canonRF"
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z9",
+      "sensor": "fullFrame",
+      "mount": "nikonZ"
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z8",
+      "sensor": "fullFrame",
+      "mount": "nikonZ"
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z6III",
+      "sensor": "fullFrame",
+      "mount": "nikonZ"
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z5II",
+      "sensor": "fullFrame",
+      "mount": "nikonZ"
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z5IIC",
+      "sensor": "fullFrame",
+      "mount": "nikonZ"
+    },
+    {
+      "brand": "Nikon",
+      "name": "Zf",
+      "sensor": "fullFrame",
+      "mount": "nikonZ"
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z50II",
+      "sensor": "apscNikon",
+      "mount": "nikonZ"
+    },
+    {
+      "brand": "Nikon",
+      "name": "Zfc",
+      "sensor": "apscNikon",
+      "mount": "nikonZ"
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z30",
+      "sensor": "apscNikon",
+      "mount": "nikonZ"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "X-H2",
+      "sensor": "apsc",
+      "mount": "fujiX"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "X-H2S",
+      "sensor": "apsc",
+      "mount": "fujiX"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "X-T6",
+      "sensor": "apsc",
+      "mount": "fujiX"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "X-T5",
+      "sensor": "apsc",
+      "mount": "fujiX"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "X-T50",
+      "sensor": "apsc",
+      "mount": "fujiX"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "X-T30 III",
+      "sensor": "apsc",
+      "mount": "fujiX"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "X-S20",
+      "sensor": "apsc",
+      "mount": "fujiX"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "X-E5",
+      "sensor": "apsc",
+      "mount": "fujiX"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "X-M5",
+      "sensor": "apsc",
+      "mount": "fujiX"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GFX100 II",
+      "sensor": "gfx",
+      "mount": "fujiG"
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GFX100S II",
+      "sensor": "gfx",
+      "mount": "fujiG"
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S1R II",
+      "sensor": "fullFrameLumix",
+      "mount": "lMount"
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S1 II",
+      "sensor": "fullFrameLumix",
+      "mount": "lMount"
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S1 IIE",
+      "sensor": "fullFrameLumix",
+      "mount": "lMount"
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S5II",
+      "sensor": "fullFrameLumix",
+      "mount": "lMount"
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S5IIX",
+      "sensor": "fullFrameLumix",
+      "mount": "lMount"
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S9",
+      "sensor": "fullFrameLumix",
+      "mount": "lMount"
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX G9II",
+      "sensor": "mft",
+      "mount": "mft"
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX GH7",
+      "sensor": "mft",
+      "mount": "mft"
+    },
+    {
+      "brand": "OM System",
+      "name": "OM-1 Mark II",
+      "sensor": "mft",
+      "mount": "mft"
+    },
+    {
+      "brand": "OM System",
+      "name": "OM-3",
+      "sensor": "mft",
+      "mount": "mft"
+    },
+    {
+      "brand": "OM System",
+      "name": "OM-5 Mark II",
+      "sensor": "mft",
+      "mount": "mft"
+    },
+    {
+      "brand": "OM System",
+      "name": "PEN",
+      "sensor": "mft",
+      "mount": "mft"
+    }
+  ],
+  "lenses": [
+    {
+      "brand": "Sony",
+      "name": "FE 16-35mm F2.8 GM II",
+      "mount": "sonyE",
+      "minMm": 16.0,
+      "maxMm": 35.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 16-25mm F2.8 G",
+      "mount": "sonyE",
+      "minMm": 16.0,
+      "maxMm": 25.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 24-70mm F2.8 GM II",
+      "mount": "sonyE",
+      "minMm": 24.0,
+      "maxMm": 70.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 24-50mm F2.8 G",
+      "mount": "sonyE",
+      "minMm": 24.0,
+      "maxMm": 50.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 20-70mm F4 G",
+      "mount": "sonyE",
+      "minMm": 20.0,
+      "maxMm": 70.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 24-105mm F4 G OSS",
+      "mount": "sonyE",
+      "minMm": 24.0,
+      "maxMm": 105.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 28-60mm F4-5.6",
+      "mount": "sonyE",
+      "minMm": 28.0,
+      "maxMm": 60.0,
+      "apWide": 4.0,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 70-200mm F2.8 GM OSS II",
+      "mount": "sonyE",
+      "minMm": 70.0,
+      "maxMm": 200.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 70-200mm F4 Macro G OSS II",
+      "mount": "sonyE",
+      "minMm": 70.0,
+      "maxMm": 200.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 100-400mm F4.5 GM OSS",
+      "mount": "sonyE",
+      "minMm": 100.0,
+      "maxMm": 400.0,
+      "apWide": 4.5
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 100-400mm F4.5-5.6 GM OSS",
+      "mount": "sonyE",
+      "minMm": 100.0,
+      "maxMm": 400.0,
+      "apWide": 4.5,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 200-600mm F5.6-6.3 G OSS",
+      "mount": "sonyE",
+      "minMm": 200.0,
+      "maxMm": 600.0,
+      "apWide": 5.6,
+      "apTele": 6.3
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 20mm F1.8 G",
+      "mount": "sonyE",
+      "minMm": 20.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 24mm F1.4 GM",
+      "mount": "sonyE",
+      "minMm": 24.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 35mm F1.4 GM",
+      "mount": "sonyE",
+      "minMm": 35.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 35mm F1.8",
+      "mount": "sonyE",
+      "minMm": 35.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 40mm F2.5 G",
+      "mount": "sonyE",
+      "minMm": 40.0,
+      "apWide": 2.5
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 50mm F1.2 GM",
+      "mount": "sonyE",
+      "minMm": 50.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 50mm F1.4 GM",
+      "mount": "sonyE",
+      "minMm": 50.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 50mm F1.8",
+      "mount": "sonyE",
+      "minMm": 50.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 50mm F2.5 G",
+      "mount": "sonyE",
+      "minMm": 50.0,
+      "apWide": 2.5
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 85mm F1.4 GM II",
+      "mount": "sonyE",
+      "minMm": 85.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 85mm F1.8",
+      "mount": "sonyE",
+      "minMm": 85.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 90mm F2.8 Macro G OSS",
+      "mount": "sonyE",
+      "minMm": 90.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 100mm F2.8 Macro GM OSS",
+      "mount": "sonyE",
+      "minMm": 100.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 135mm F1.8 GM",
+      "mount": "sonyE",
+      "minMm": 135.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 400mm F4.5 GM OSS",
+      "mount": "sonyE",
+      "minMm": 400.0,
+      "apWide": 4.5
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 600mm F6.3 GM OSS",
+      "mount": "sonyE",
+      "minMm": 600.0,
+      "apWide": 6.3
+    },
+    {
+      "brand": "Sigma",
+      "name": "24-70mm F2.8 DG DN II Art (E)",
+      "mount": "sonyE",
+      "minMm": 24.0,
+      "maxMm": 70.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sigma",
+      "name": "28-70mm F2.8 DG DN C (E)",
+      "mount": "sonyE",
+      "minMm": 28.0,
+      "maxMm": 70.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sigma",
+      "name": "85mm F1.4 DG DN Art (E)",
+      "mount": "sonyE",
+      "minMm": 85.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Tamron",
+      "name": "28-75mm F2.8 Di III VXD G2 (E)",
+      "mount": "sonyE",
+      "minMm": 28.0,
+      "maxMm": 75.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Tamron",
+      "name": "28-200mm F2.8-5.6 Di III RXD (E)",
+      "mount": "sonyE",
+      "minMm": 28.0,
+      "maxMm": 200.0,
+      "apWide": 2.8,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 8-14mm F3.5 Fisheye G",
+      "mount": "sonyE",
+      "minMm": 8.0,
+      "maxMm": 14.0,
+      "apWide": 3.5
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 50-150mm F2 GM",
+      "mount": "sonyE",
+      "minMm": 50.0,
+      "maxMm": 150.0,
+      "apWide": 2.0
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 100-400mm F5.6-8 OSS",
+      "mount": "sonyE",
+      "minMm": 100.0,
+      "maxMm": 400.0,
+      "apWide": 5.6,
+      "apTele": 8.0
+    },
+    {
+      "brand": "Sony",
+      "name": "FE 400-800mm F6.3-8 G OSS",
+      "mount": "sonyE",
+      "minMm": 400.0,
+      "maxMm": 800.0,
+      "apWide": 6.3,
+      "apTele": 8.0
+    },
+    {
+      "brand": "Sigma",
+      "name": "20-60mm F2.8-4 DG C (E)",
+      "mount": "sonyE",
+      "minMm": 20.0,
+      "maxMm": 60.0,
+      "apWide": 2.8,
+      "apTele": 4.0
+    },
+    {
+      "brand": "Sigma",
+      "name": "35mm F1.4 DG II Art (E)",
+      "mount": "sonyE",
+      "minMm": 35.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Sigma",
+      "name": "85mm F1.2 DG Art (E)",
+      "mount": "sonyE",
+      "minMm": 85.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "Tamron",
+      "name": "25-200mm F2.8-5.6 Di III VXD G2 (E)",
+      "mount": "sonyE",
+      "minMm": 25.0,
+      "maxMm": 200.0,
+      "apWide": 2.8,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Tamron",
+      "name": "35-100mm F2.8 Di III VXD (E)",
+      "mount": "sonyE",
+      "minMm": 35.0,
+      "maxMm": 100.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Viltrox",
+      "name": "AF 35mm F1.4 Pro (E)",
+      "mount": "sonyE",
+      "minMm": 35.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Viltrox",
+      "name": "AF 35mm F1.8 II EVO (E)",
+      "mount": "sonyE",
+      "minMm": 35.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Viltrox",
+      "name": "AF 55mm F1.8 EVO (E)",
+      "mount": "sonyE",
+      "minMm": 55.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Zeiss",
+      "name": "Otus ML 85mm F1.4 (E)",
+      "mount": "sonyE",
+      "minMm": 85.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Samyang",
+      "name": "AF 35mm F1.8 Prima (E)",
+      "mount": "sonyE",
+      "minMm": 35.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Laowa",
+      "name": "200mm F2 AF FE",
+      "mount": "sonyE",
+      "minMm": 200.0,
+      "apWide": 2.0
+    },
+    {
+      "brand": "Sirui",
+      "name": "Astra 50mm T1.8 Anamorphic AF (E)",
+      "mount": "sonyE",
+      "minMm": 50.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Meike",
+      "name": "AF 24mm F1.4 Mix (E)",
+      "mount": "sonyE",
+      "minMm": 24.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "AstrHori",
+      "name": "AF 85mm F1.8 II (E)",
+      "mount": "sonyE",
+      "minMm": 85.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Pergear",
+      "name": "50mm F1.4 MF (E)",
+      "mount": "sonyE",
+      "minMm": 50.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "SongRaw",
+      "name": "50mm F1.2 Moonlit (E)",
+      "mount": "sonyE",
+      "minMm": 50.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "Brightin Star",
+      "name": "AF 24mm F1.8 (E)",
+      "mount": "sonyE",
+      "minMm": 24.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Brightin Star",
+      "name": "MF 35mm F1.4 (E)",
+      "mount": "sonyE",
+      "minMm": 35.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Brightin Star",
+      "name": "MF 50mm F1.05 (E)",
+      "mount": "sonyE",
+      "minMm": 50.0,
+      "apWide": 1.05
+    },
+    {
+      "brand": "Brightin Star",
+      "name": "MF 11mm F2.8 II Fisheye (E)",
+      "mount": "sonyE",
+      "minMm": 11.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Lomography",
+      "name": "Petzval 27mm F1.7 (E)",
+      "mount": "sonyE",
+      "minMm": 27.0,
+      "apWide": 1.7
+    },
+    {
+      "brand": "Lomography",
+      "name": "Petzval 35mm F2 (E)",
+      "mount": "sonyE",
+      "minMm": 35.0,
+      "apWide": 2.0
+    },
+    {
+      "brand": "Sony",
+      "name": "E PZ 16-50mm F3.5-5.6 OSS II",
+      "mount": "sonyE",
+      "minMm": 16.0,
+      "maxMm": 50.0,
+      "apWide": 3.5,
+      "apTele": 5.6,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sony",
+      "name": "E PZ 10-20mm F4 G",
+      "mount": "sonyE",
+      "minMm": 10.0,
+      "maxMm": 20.0,
+      "apWide": 4.0,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sony",
+      "name": "E 16-55mm F2.8 G",
+      "mount": "sonyE",
+      "minMm": 16.0,
+      "maxMm": 55.0,
+      "apWide": 2.8,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sony",
+      "name": "E 18-135mm F3.5-5.6 OSS",
+      "mount": "sonyE",
+      "minMm": 18.0,
+      "maxMm": 135.0,
+      "apWide": 3.5,
+      "apTele": 5.6,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sony",
+      "name": "E 11mm F1.8",
+      "mount": "sonyE",
+      "minMm": 11.0,
+      "apWide": 1.8,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sony",
+      "name": "E 15mm F1.4 G",
+      "mount": "sonyE",
+      "minMm": 15.0,
+      "apWide": 1.4,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sigma",
+      "name": "18-50mm F2.8 DC DN C (E)",
+      "mount": "sonyE",
+      "minMm": 18.0,
+      "maxMm": 50.0,
+      "apWide": 2.8,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sigma",
+      "name": "30mm F1.4 DC DN C (E)",
+      "mount": "sonyE",
+      "minMm": 30.0,
+      "apWide": 1.4,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sigma",
+      "name": "56mm F1.4 DC DN C (E)",
+      "mount": "sonyE",
+      "minMm": 56.0,
+      "apWide": 1.4,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sigma",
+      "name": "12mm F1.4 DC C (E)",
+      "mount": "sonyE",
+      "minMm": 12.0,
+      "apWide": 1.4,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sigma",
+      "name": "50-120mm F2.8 DC OS C (E)",
+      "mount": "sonyE",
+      "minMm": 50.0,
+      "maxMm": 120.0,
+      "apWide": 2.8,
+      "cropOnly": true
+    },
+    {
+      "brand": "Viltrox",
+      "name": "AF 40mm F1.2 Pro (E)",
+      "mount": "sonyE",
+      "minMm": 40.0,
+      "apWide": 1.2,
+      "cropOnly": true
+    },
+    {
+      "brand": "Viltrox",
+      "name": "AF 56mm F1.2 Pro (E)",
+      "mount": "sonyE",
+      "minMm": 56.0,
+      "apWide": 1.2,
+      "cropOnly": true
+    },
+    {
+      "brand": "Meike",
+      "name": "AF 25mm F1.7 Air (E)",
+      "mount": "sonyE",
+      "minMm": 25.0,
+      "apWide": 1.7,
+      "cropOnly": true
+    },
+    {
+      "brand": "Tamron",
+      "name": "17-70mm F2.8 Di III-A VC RXD (E)",
+      "mount": "sonyE",
+      "minMm": 17.0,
+      "maxMm": 70.0,
+      "apWide": 2.8,
+      "cropOnly": true
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 15-35mm F2.8 L IS USM",
+      "mount": "canonRF",
+      "minMm": 15.0,
+      "maxMm": 35.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 24-70mm F2.8 L IS USM",
+      "mount": "canonRF",
+      "minMm": 24.0,
+      "maxMm": 70.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 28-70mm F2.8 IS STM",
+      "mount": "canonRF",
+      "minMm": 28.0,
+      "maxMm": 70.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 24-105mm F4 L IS USM",
+      "mount": "canonRF",
+      "minMm": 24.0,
+      "maxMm": 105.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 24-105mm F4-7.1 IS STM",
+      "mount": "canonRF",
+      "minMm": 24.0,
+      "maxMm": 105.0,
+      "apWide": 4.0,
+      "apTele": 7.1
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 24-240mm F4-6.3 IS USM",
+      "mount": "canonRF",
+      "minMm": 24.0,
+      "maxMm": 240.0,
+      "apWide": 4.0,
+      "apTele": 6.3
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 20-50mm F4 L IS USM PZ",
+      "mount": "canonRF",
+      "minMm": 20.0,
+      "maxMm": 50.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 70-200mm F2.8 L IS USM",
+      "mount": "canonRF",
+      "minMm": 70.0,
+      "maxMm": 200.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 100-400mm F5.6-8 IS USM",
+      "mount": "canonRF",
+      "minMm": 100.0,
+      "maxMm": 400.0,
+      "apWide": 5.6,
+      "apTele": 8.0
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 100-500mm F4.5-7.1 L IS USM",
+      "mount": "canonRF",
+      "minMm": 100.0,
+      "maxMm": 500.0,
+      "apWide": 4.5,
+      "apTele": 7.1
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 16mm F2.8 STM",
+      "mount": "canonRF",
+      "minMm": 16.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 24mm F1.4 L VCM",
+      "mount": "canonRF",
+      "minMm": 24.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 28mm F2.8 STM",
+      "mount": "canonRF",
+      "minMm": 28.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 35mm F1.4 L VCM",
+      "mount": "canonRF",
+      "minMm": 35.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 35mm F1.8 Macro IS STM",
+      "mount": "canonRF",
+      "minMm": 35.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 50mm F1.2 L USM",
+      "mount": "canonRF",
+      "minMm": 50.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 50mm F1.4 L VCM",
+      "mount": "canonRF",
+      "minMm": 50.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 50mm F1.8 STM",
+      "mount": "canonRF",
+      "minMm": 50.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 85mm F1.2 L USM",
+      "mount": "canonRF",
+      "minMm": 85.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 85mm F2 Macro IS STM",
+      "mount": "canonRF",
+      "minMm": 85.0,
+      "apWide": 2.0
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 14mm F1.4 L VCM",
+      "mount": "canonRF",
+      "minMm": 14.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 100mm F2.8 L Macro IS USM",
+      "mount": "canonRF",
+      "minMm": 100.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Canon",
+      "name": "RF 135mm F1.8 L IS USM",
+      "mount": "canonRF",
+      "minMm": 135.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Canon",
+      "name": "RF-S 10-18mm F4.5-6.3 IS STM",
+      "mount": "canonRF",
+      "minMm": 10.0,
+      "maxMm": 18.0,
+      "apWide": 4.5,
+      "apTele": 6.3,
+      "cropOnly": true
+    },
+    {
+      "brand": "Canon",
+      "name": "RF-S 18-45mm F4.5-6.3 IS STM",
+      "mount": "canonRF",
+      "minMm": 18.0,
+      "maxMm": 45.0,
+      "apWide": 4.5,
+      "apTele": 6.3,
+      "cropOnly": true
+    },
+    {
+      "brand": "Canon",
+      "name": "RF-S 18-150mm F3.5-6.3 IS STM",
+      "mount": "canonRF",
+      "minMm": 18.0,
+      "maxMm": 150.0,
+      "apWide": 3.5,
+      "apTele": 6.3,
+      "cropOnly": true
+    },
+    {
+      "brand": "Canon",
+      "name": "RF-S 55-210mm F5-7.1 IS STM",
+      "mount": "canonRF",
+      "minMm": 55.0,
+      "maxMm": 210.0,
+      "apWide": 5.0,
+      "apTele": 7.1,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sigma",
+      "name": "18-50mm F2.8 DC DN C (RF)",
+      "mount": "canonRF",
+      "minMm": 18.0,
+      "maxMm": 50.0,
+      "apWide": 2.8,
+      "cropOnly": true
+    },
+    {
+      "brand": "Sigma",
+      "name": "50-120mm F2.8 DC OS C (RF)",
+      "mount": "canonRF",
+      "minMm": 50.0,
+      "maxMm": 120.0,
+      "apWide": 2.8,
+      "cropOnly": true
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 14-24mm f/2.8 S",
+      "mount": "nikonZ",
+      "minMm": 14.0,
+      "maxMm": 24.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 14-30mm f/4 S",
+      "mount": "nikonZ",
+      "minMm": 14.0,
+      "maxMm": 30.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 24-70mm f/2.8 S",
+      "mount": "nikonZ",
+      "minMm": 24.0,
+      "maxMm": 70.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 24-70mm f/4 S",
+      "mount": "nikonZ",
+      "minMm": 24.0,
+      "maxMm": 70.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 28-75mm f/2.8",
+      "mount": "nikonZ",
+      "minMm": 28.0,
+      "maxMm": 75.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 24-120mm f/4 S",
+      "mount": "nikonZ",
+      "minMm": 24.0,
+      "maxMm": 120.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 24-200mm f/4-6.3 VR",
+      "mount": "nikonZ",
+      "minMm": 24.0,
+      "maxMm": 200.0,
+      "apWide": 4.0,
+      "apTele": 6.3
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 70-200mm f/2.8 VR S II",
+      "mount": "nikonZ",
+      "minMm": 70.0,
+      "maxMm": 200.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 70-200mm f/2.8 VR S",
+      "mount": "nikonZ",
+      "minMm": 70.0,
+      "maxMm": 200.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 100-400mm f/4.5-5.6 VR S",
+      "mount": "nikonZ",
+      "minMm": 100.0,
+      "maxMm": 400.0,
+      "apWide": 4.5,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 180-600mm f/5.6-6.3 VR",
+      "mount": "nikonZ",
+      "minMm": 180.0,
+      "maxMm": 600.0,
+      "apWide": 5.6,
+      "apTele": 6.3
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 26mm f/2.8",
+      "mount": "nikonZ",
+      "minMm": 26.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 28mm f/2.8",
+      "mount": "nikonZ",
+      "minMm": 28.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 35mm f/1.4",
+      "mount": "nikonZ",
+      "minMm": 35.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 35mm f/1.8 S",
+      "mount": "nikonZ",
+      "minMm": 35.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 40mm f/2",
+      "mount": "nikonZ",
+      "minMm": 40.0,
+      "apWide": 2.0
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 50mm f/1.2 S",
+      "mount": "nikonZ",
+      "minMm": 50.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 50mm f/1.4",
+      "mount": "nikonZ",
+      "minMm": 50.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 50mm f/1.8 S",
+      "mount": "nikonZ",
+      "minMm": 50.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z MC 50mm f/2.8",
+      "mount": "nikonZ",
+      "minMm": 50.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 85mm f/1.8 S",
+      "mount": "nikonZ",
+      "minMm": 85.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z MC 105mm f/2.8 VR S",
+      "mount": "nikonZ",
+      "minMm": 105.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z 135mm f/1.8 S Plena",
+      "mount": "nikonZ",
+      "minMm": 135.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z DX 12-28mm f/3.5-5.6 PZ VR",
+      "mount": "nikonZ",
+      "minMm": 12.0,
+      "maxMm": 28.0,
+      "apWide": 3.5,
+      "apTele": 5.6,
+      "cropOnly": true
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z DX 16-50mm f/3.5-6.3 VR",
+      "mount": "nikonZ",
+      "minMm": 16.0,
+      "maxMm": 50.0,
+      "apWide": 3.5,
+      "apTele": 6.3,
+      "cropOnly": true
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z DX 18-140mm f/3.5-6.3 VR",
+      "mount": "nikonZ",
+      "minMm": 18.0,
+      "maxMm": 140.0,
+      "apWide": 3.5,
+      "apTele": 6.3,
+      "cropOnly": true
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z DX 50-250mm f/4.5-6.3 VR",
+      "mount": "nikonZ",
+      "minMm": 50.0,
+      "maxMm": 250.0,
+      "apWide": 4.5,
+      "apTele": 6.3,
+      "cropOnly": true
+    },
+    {
+      "brand": "Nikon",
+      "name": "Z DX 24mm f/1.7",
+      "mount": "nikonZ",
+      "minMm": 24.0,
+      "apWide": 1.7,
+      "cropOnly": true
+    },
+    {
+      "brand": "Viltrox",
+      "name": "AF 40mm F1.2 Pro (Z)",
+      "mount": "nikonZ",
+      "minMm": 40.0,
+      "apWide": 1.2,
+      "cropOnly": true
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XC 15-45mm F3.5-5.6 OIS PZ",
+      "mount": "fujiX",
+      "minMm": 15.0,
+      "maxMm": 45.0,
+      "apWide": 3.5,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 10-24mm F4 R OIS WR",
+      "mount": "fujiX",
+      "minMm": 10.0,
+      "maxMm": 24.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 16-50mm F2.8-4.8 R LM WR",
+      "mount": "fujiX",
+      "minMm": 16.0,
+      "maxMm": 50.0,
+      "apWide": 2.8,
+      "apTele": 4.8
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 16-55mm F2.8 R LM WR II",
+      "mount": "fujiX",
+      "minMm": 16.0,
+      "maxMm": 55.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 18-55mm F2.8-4 R LM OIS",
+      "mount": "fujiX",
+      "minMm": 18.0,
+      "maxMm": 55.0,
+      "apWide": 2.8,
+      "apTele": 4.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 16-80mm F4 R OIS WR",
+      "mount": "fujiX",
+      "minMm": 16.0,
+      "maxMm": 80.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 50-140mm F2.8 R LM OIS WR II",
+      "mount": "fujiX",
+      "minMm": 50.0,
+      "maxMm": 140.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 50-140mm F2.8 R LM OIS WR",
+      "mount": "fujiX",
+      "minMm": 50.0,
+      "maxMm": 140.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 70-300mm F4-5.6 R LM OIS WR",
+      "mount": "fujiX",
+      "minMm": 70.0,
+      "maxMm": 300.0,
+      "apWide": 4.0,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 18mm F1.4 R LM WR",
+      "mount": "fujiX",
+      "minMm": 18.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 23mm F1.4 R LM WR",
+      "mount": "fujiX",
+      "minMm": 23.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 23mm F2 R WR",
+      "mount": "fujiX",
+      "minMm": 23.0,
+      "apWide": 2.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 27mm F2.8 R WR",
+      "mount": "fujiX",
+      "minMm": 27.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 30mm F2.8 R LM WR Macro",
+      "mount": "fujiX",
+      "minMm": 30.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 33mm F1.4 R LM WR",
+      "mount": "fujiX",
+      "minMm": 33.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 35mm F2 R WR",
+      "mount": "fujiX",
+      "minMm": 35.0,
+      "apWide": 2.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 50mm F2 R WR",
+      "mount": "fujiX",
+      "minMm": 50.0,
+      "apWide": 2.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 56mm F1.2 R WR",
+      "mount": "fujiX",
+      "minMm": 56.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 80mm F2.8 R LM OIS WR Macro",
+      "mount": "fujiX",
+      "minMm": 80.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 90mm F2 R LM WR",
+      "mount": "fujiX",
+      "minMm": 90.0,
+      "apWide": 2.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "XF 400mm F4.5 R LM OIS WR",
+      "mount": "fujiX",
+      "minMm": 400.0,
+      "apWide": 4.5
+    },
+    {
+      "brand": "Sigma",
+      "name": "18-50mm F2.8 DC DN C (X)",
+      "mount": "fujiX",
+      "minMm": 18.0,
+      "maxMm": 50.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Tamron",
+      "name": "17-70mm F2.8 Di III-A VC RXD (X)",
+      "mount": "fujiX",
+      "minMm": 17.0,
+      "maxMm": 70.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sigma",
+      "name": "50-120mm F2.8 DC OS C (X)",
+      "mount": "fujiX",
+      "minMm": 50.0,
+      "maxMm": 120.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Viltrox",
+      "name": "AF 40mm F1.2 Pro (X)",
+      "mount": "fujiX",
+      "minMm": 40.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 20-35mm F4 R WR",
+      "mount": "fujiG",
+      "minMm": 20.0,
+      "maxMm": 35.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 32-64mm F4 R LM WR",
+      "mount": "fujiG",
+      "minMm": 32.0,
+      "maxMm": 64.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 35-70mm F4.5-5.6 WR",
+      "mount": "fujiG",
+      "minMm": 35.0,
+      "maxMm": 70.0,
+      "apWide": 4.5,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 45-100mm F4 R LM OIS WR",
+      "mount": "fujiG",
+      "minMm": 45.0,
+      "maxMm": 100.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 100-200mm F5.6 R LM OIS WR",
+      "mount": "fujiG",
+      "minMm": 100.0,
+      "maxMm": 200.0,
+      "apWide": 5.6
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 30mm F3.5 R WR",
+      "mount": "fujiG",
+      "minMm": 30.0,
+      "apWide": 3.5
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 45mm F2.8 R WR",
+      "mount": "fujiG",
+      "minMm": 45.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 55mm F1.7 R WR",
+      "mount": "fujiG",
+      "minMm": 55.0,
+      "apWide": 1.7
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 63mm F2.8 R WR",
+      "mount": "fujiG",
+      "minMm": 63.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 80mm F1.7 R WR",
+      "mount": "fujiG",
+      "minMm": 80.0,
+      "apWide": 1.7
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 110mm F2 R LM WR",
+      "mount": "fujiG",
+      "minMm": 110.0,
+      "apWide": 2.0
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "GF 120mm F4 R LM OIS WR Macro",
+      "mount": "fujiG",
+      "minMm": 120.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 18-40mm F4.5-6.3",
+      "mount": "lMount",
+      "minMm": 18.0,
+      "maxMm": 40.0,
+      "apWide": 4.5,
+      "apTele": 6.3
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 20-60mm F3.5-5.6",
+      "mount": "lMount",
+      "minMm": 20.0,
+      "maxMm": 60.0,
+      "apWide": 3.5,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 24-60mm F2.8",
+      "mount": "lMount",
+      "minMm": 24.0,
+      "maxMm": 60.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S PRO 24-70mm F2.8",
+      "mount": "lMount",
+      "minMm": 24.0,
+      "maxMm": 70.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 24-105mm F4 Macro O.I.S.",
+      "mount": "lMount",
+      "minMm": 24.0,
+      "maxMm": 105.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 28-200mm F4-7.1 Macro O.I.S.",
+      "mount": "lMount",
+      "minMm": 28.0,
+      "maxMm": 200.0,
+      "apWide": 4.0,
+      "apTele": 7.1
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S PRO 70-200mm F4 O.I.S.",
+      "mount": "lMount",
+      "minMm": 70.0,
+      "maxMm": 200.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 70-300mm F4.5-5.6 Macro O.I.S.",
+      "mount": "lMount",
+      "minMm": 70.0,
+      "maxMm": 300.0,
+      "apWide": 4.5,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 18mm F1.8",
+      "mount": "lMount",
+      "minMm": 18.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 24mm F1.8",
+      "mount": "lMount",
+      "minMm": 24.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 35mm F1.8",
+      "mount": "lMount",
+      "minMm": 35.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 50mm F1.8",
+      "mount": "lMount",
+      "minMm": 50.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 85mm F1.8",
+      "mount": "lMount",
+      "minMm": 85.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX S 100mm F2.8 MACRO",
+      "mount": "lMount",
+      "minMm": 100.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sigma",
+      "name": "24-70mm F2.8 DG DN II Art (L)",
+      "mount": "lMount",
+      "minMm": 24.0,
+      "maxMm": 70.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sigma",
+      "name": "28-70mm F2.8 DG DN C (L)",
+      "mount": "lMount",
+      "minMm": 28.0,
+      "maxMm": 70.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Sigma",
+      "name": "85mm F1.4 DG DN Art (L)",
+      "mount": "lMount",
+      "minMm": 85.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Sigma",
+      "name": "20-60mm F2.8-4 DG C (L)",
+      "mount": "lMount",
+      "minMm": 20.0,
+      "maxMm": 60.0,
+      "apWide": 2.8,
+      "apTele": 4.0
+    },
+    {
+      "brand": "Sigma",
+      "name": "35mm F1.4 DG II Art (L)",
+      "mount": "lMount",
+      "minMm": 35.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "Sigma",
+      "name": "85mm F1.2 DG Art (L)",
+      "mount": "lMount",
+      "minMm": 85.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX G VARIO 12-60mm F3.5-5.6",
+      "mount": "mft",
+      "minMm": 12.0,
+      "maxMm": 60.0,
+      "apWide": 3.5,
+      "apTele": 5.6
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LEICA DG 12-60mm F2.8-4.0",
+      "mount": "mft",
+      "minMm": 12.0,
+      "maxMm": 60.0,
+      "apWide": 2.8,
+      "apTele": 4.0
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX G X VARIO 12-35mm F2.8 II",
+      "mount": "mft",
+      "minMm": 12.0,
+      "maxMm": 35.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX G X VARIO 35-100mm F2.8 II",
+      "mount": "mft",
+      "minMm": 35.0,
+      "maxMm": 100.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LEICA DG SUMMILUX 9mm F1.7",
+      "mount": "mft",
+      "minMm": 9.0,
+      "apWide": 1.7
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LEICA DG SUMMILUX 15mm F1.7",
+      "mount": "mft",
+      "minMm": 15.0,
+      "apWide": 1.7
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX G 25mm F1.7",
+      "mount": "mft",
+      "minMm": 25.0,
+      "apWide": 1.7
+    },
+    {
+      "brand": "Panasonic",
+      "name": "LUMIX G 42.5mm F1.7",
+      "mount": "mft",
+      "minMm": 42.5,
+      "apWide": 1.7
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 12-40mm F2.8 PRO II",
+      "mount": "mft",
+      "minMm": 12.0,
+      "maxMm": 40.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 12-45mm F4 PRO",
+      "mount": "mft",
+      "minMm": 12.0,
+      "maxMm": 45.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 12-100mm F4 IS PRO",
+      "mount": "mft",
+      "minMm": 12.0,
+      "maxMm": 100.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 14-150mm F4-5.6 II",
+      "mount": "mft",
+      "minMm": 14.0,
+      "maxMm": 150.0,
+      "apWide": 4.0,
+      "apTele": 5.6
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 40-150mm F2.8 PRO",
+      "mount": "mft",
+      "minMm": 40.0,
+      "maxMm": 150.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 40-150mm F4 PRO",
+      "mount": "mft",
+      "minMm": 40.0,
+      "maxMm": 150.0,
+      "apWide": 4.0
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 20mm F1.4 PRO",
+      "mount": "mft",
+      "minMm": 20.0,
+      "apWide": 1.4
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 25mm F1.8",
+      "mount": "mft",
+      "minMm": 25.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 25mm F1.2 PRO",
+      "mount": "mft",
+      "minMm": 25.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 45mm F1.8",
+      "mount": "mft",
+      "minMm": 45.0,
+      "apWide": 1.8
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 45mm F1.2 PRO",
+      "mount": "mft",
+      "minMm": 45.0,
+      "apWide": 1.2
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 60mm F2.8 Macro",
+      "mount": "mft",
+      "minMm": 60.0,
+      "apWide": 2.8
+    },
+    {
+      "brand": "OM System",
+      "name": "M.ZUIKO 90mm F3.5 Macro IS PRO",
+      "mount": "mft",
+      "minMm": 90.0,
+      "apWide": 3.5
+    }
+  ]
+}
