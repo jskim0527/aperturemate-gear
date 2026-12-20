@@ -616,6 +616,15 @@
       "apTele": 5.6
     },
     {
+      "brand": "Tamron",
+      "name": "28-300mm F4-7.1 Di III VC VXD (E)",
+      "mount": "sonyE",
+      "minMm": 28.0,
+      "maxMm": 300.0,
+      "apWide": 4.0,
+      "apTele": 7.1
+    },
+    {
       "brand": "Sony",
       "name": "FE 8-14mm F3.5 Fisheye G",
       "mount": "sonyE",
