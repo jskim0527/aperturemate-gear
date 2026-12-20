@@ -1,6 +1,36 @@
 {
   "version": 1,
   "updated": "2026-12-20",
+  "sharpnessScale": {
+    "source": "lenstip",
+    "basis": "mtf50 / decent",
+    "grades": [
+      {
+        "name": "Outstanding",
+        "min": 2.0
+      },
+      {
+        "name": "Excellent",
+        "min": 1.8
+      },
+      {
+        "name": "Very Good",
+        "min": 1.6
+      },
+      {
+        "name": "Good",
+        "min": 1.4
+      },
+      {
+        "name": "Average",
+        "min": 1.2
+      },
+      {
+        "name": "Bad",
+        "min": 0
+      }
+    ]
+  },
   "cameras": [
     {
       "brand": "Sony",
@@ -370,7 +400,17 @@
       "mount": "sonyE",
       "minMm": 16.0,
       "maxMm": 35.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 16.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/654.4-Lens_review-Sony_FE_16-35_mm_f_2.8_GM_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -402,7 +442,16 @@
       "mount": "sonyE",
       "minMm": 20.0,
       "maxMm": 70.0,
-      "apWide": 4.0
+      "apWide": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/643.4-Lens_review-Sony_FE_20-70_mm_f_4_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -410,7 +459,16 @@
       "mount": "sonyE",
       "minMm": 24.0,
       "maxMm": 105.0,
-      "apWide": 4.0
+      "apWide": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 60.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/642.4-Lens_review-Sony_FE_24-105_mm_f_4_G_OSS_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -427,7 +485,16 @@
       "mount": "sonyE",
       "minMm": 70.0,
       "maxMm": 200.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 80.0,
+        "decent": 40.0,
+        "focalMm": 135.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/617.4-Lens_review-Sony_FE_70-200_mm_f_2.8_GM_OSS_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -435,7 +502,16 @@
       "mount": "sonyE",
       "minMm": 70.0,
       "maxMm": 200.0,
-      "apWide": 4.0
+      "apWide": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 67.5,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/651.4-Lens_review-Sony_FE_70-200_mm_f_4_Macro_G_OSS_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -461,14 +537,32 @@
       "minMm": 200.0,
       "maxMm": 600.0,
       "apWide": 5.6,
-      "apTele": 6.3
+      "apTele": 6.3,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 52.5,
+        "decent": 40.0,
+        "focalMm": 600.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/690.4-Lens_review-Sony_FE_200-600_mm_f_5.6-6.3_G_OSS_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 20mm F1.8 G",
       "mount": "sonyE",
       "minMm": 20.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 83.7,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 20.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/629.4-Lens_review-Sony_FE_20_mm_f_1.8_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -482,35 +576,81 @@
       "name": "FE 35mm F1.4 GM",
       "mount": "sonyE",
       "minMm": 35.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 79.7,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 35.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/598.4-Lens_review-Sony_FE_35_mm_f_1.4_GM_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 35mm F1.8",
       "mount": "sonyE",
       "minMm": 35.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 35.0,
+        "approx": true,
+        "camera": "Sony A7R II",
+        "url": "https://www.lenstip.com/593.4-Lens_review-Sony_FE_35_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 40mm F2.5 G",
       "mount": "sonyE",
       "minMm": 40.0,
-      "apWide": 2.5
+      "apWide": 2.5,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 75.0,
+        "decent": 40.0,
+        "focalMm": 40.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://lenstip.com/602.4-Lens_review-Sony_FE_40_mm_f_2.5_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 50mm F1.2 GM",
       "mount": "sonyE",
       "minMm": 50.0,
-      "apWide": 1.2
+      "apWide": 1.2,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 79.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 50.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/601.4-Lens_review-Sony_FE_50_mm_f_1.2_GM_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 50mm F1.4 GM",
       "mount": "sonyE",
       "minMm": 50.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 90.9,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 50.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/645.4-Lens_review-Sony_FE_50_mm_f_1.4_GM_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -524,28 +664,65 @@
       "name": "FE 50mm F2.5 G",
       "mount": "sonyE",
       "minMm": 50.0,
-      "apWide": 2.5
+      "apWide": 2.5,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 76.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 50.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/605.4-Lens_review-Sony_FE_50_mm_f_2.5_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 85mm F1.4 GM II",
       "mount": "sonyE",
       "minMm": 85.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 85.8,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 85.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/674.4-Lens_review-Sony_FE_85_mm_f_1.4_GM_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 85mm F1.8",
       "mount": "sonyE",
       "minMm": 85.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 66.5,
+        "decent": 40.0,
+        "fNumber": 5.6,
+        "focalMm": 85.0,
+        "camera": "Sony A7R II",
+        "url": "https://www.lenstip.com/557.4-Lens_review-Sony_FE_85_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 90mm F2.8 Macro G OSS",
       "mount": "sonyE",
       "minMm": 90.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 90.0,
+        "approx": true,
+        "camera": "Sony A7R II",
+        "url": "https://www.lenstip.com/561.4-Lens_review-Sony_FE_90_mm_f_2.8_Macro_G_OSS_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -559,7 +736,17 @@
       "name": "FE 135mm F1.8 GM",
       "mount": "sonyE",
       "minMm": 135.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 80.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 135.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/635.4-Lens_review-__Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -589,7 +776,17 @@
       "mount": "sonyE",
       "minMm": 28.0,
       "maxMm": 70.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 28.0,
+        "approx": true,
+        "camera": "Sony A7R IIIa",
+        "url": "https://www.lenstip.com/688.4-Lens_review-Sigma_C_28-70_mm_f_2.8_DG_DN_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -604,7 +801,16 @@
       "mount": "sonyE",
       "minMm": 28.0,
       "maxMm": 75.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 79.5,
+        "decent": 40.0,
+        "focalMm": 50.0,
+        "approx": true,
+        "camera": "Sony A7R II/IIIa",
+        "url": "https://www.lenstip.com/661.4-Lens_review-Tamron_28-75_mm_f_2.8_Di_III_VXD_G2_Image_resolution.html"
+      }
     },
     {
       "brand": "Tamron",
@@ -638,7 +844,16 @@
       "mount": "sonyE",
       "minMm": 50.0,
       "maxMm": 150.0,
-      "apWide": 2.0
+      "apWide": 2.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 85.7,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 100.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/693.4-Lens_review-Sony_FE_50-150_mm_f_2_GM_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -656,7 +871,17 @@
       "minMm": 400.0,
       "maxMm": 800.0,
       "apWide": 6.3,
-      "apTele": 8.0
+      "apTele": 8.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 55.0,
+        "decent": 40.0,
+        "fNumber": 8.0,
+        "focalMm": 400.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/697.4-Lens_review-Sony_FE_400-800_mm_f_6.3-8_G_OSS_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -672,14 +897,32 @@
       "name": "35mm F1.4 DG II Art (E)",
       "mount": "sonyE",
       "minMm": 35.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 83.6,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 35.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/727.4-Lens_review-Sigma_A_35_mm_f_1.4_DG_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
       "name": "85mm F1.2 DG Art (E)",
       "mount": "sonyE",
       "minMm": 85.0,
-      "apWide": 1.2
+      "apWide": 1.2,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 90.4,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 85.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/735.4-Lens_review-Sigma_A_85_mm_f_1.2_DG_Image_resolution.html"
+      }
     },
     {
       "brand": "Tamron",
@@ -717,7 +960,16 @@
       "name": "AF 55mm F1.8 EVO (E)",
       "mount": "sonyE",
       "minMm": 55.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 85.7,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 55.0,
+        "camera": "Sony A7R IIIa",
+        "url": "https://www.lenstip.com/728.4-Lens_review-Viltrox_AF_55_mm_f_1.8_EVO_Image_resolution.html"
+      }
     },
     {
       "brand": "Zeiss",
@@ -834,7 +1086,17 @@
       "minMm": 10.0,
       "maxMm": 20.0,
       "apWide": 4.0,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 73.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 10.0,
+        "approx": true,
+        "camera": "Sony A7R III (APS-C)",
+        "url": "https://www.lenstip.com/632.4-Lens_review-Sony_E_PZ_10-20_mm_f_4_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -861,7 +1123,16 @@
       "mount": "sonyE",
       "minMm": 11.0,
       "apWide": 1.8,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 82.1,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 11.0,
+        "camera": "Sony A7R III (APS-C)",
+        "url": "https://www.lenstip.com/631.4-Lens_review-Sony_E_11_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -869,7 +1140,17 @@
       "mount": "sonyE",
       "minMm": 15.0,
       "apWide": 1.4,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 80.0,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 15.0,
+        "approx": true,
+        "camera": "Sony A7R III (APS-C)",
+        "url": "https://www.lenstip.com/630.4-Lens_review-Sony_E_15_mm_f_1.4_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -886,7 +1167,16 @@
       "mount": "sonyE",
       "minMm": 30.0,
       "apWide": 1.4,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 83.8,
+        "decent": 44.5,
+        "fNumber": 2.8,
+        "focalMm": 30.0,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/477.4-Lens_review-Sigma_C_30_mm_f_1.4_DC_DN_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -894,7 +1184,15 @@
       "mount": "sonyE",
       "minMm": 56.0,
       "apWide": 1.4,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 82.4,
+        "decent": 40.0,
+        "focalMm": 56.0,
+        "camera": "Sony A7R II (APS-C)",
+        "url": "https://www.lenstip.com/550.4-Lens_review-Sigma_C_56_mm_f_1.4_DC_DN_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -902,7 +1200,16 @@
       "mount": "sonyE",
       "minMm": 12.0,
       "apWide": 1.4,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 86.6,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 12.0,
+        "camera": "Sony A7R IIIa (APS-C)",
+        "url": "https://www.lenstip.com/709.4-Lens_review-Sigma_C_12_mm_f_1.4_DC_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -944,7 +1251,15 @@
       "minMm": 17.0,
       "maxMm": 70.0,
       "apWide": 2.8,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 81.0,
+        "decent": 40.0,
+        "focalMm": 70.0,
+        "camera": "Sony A7R II/III (APS-C)",
+        "url": "https://www.lenstip.com/625.4-Lens_review-Tamron_17-70_mm_f_2.8_Di_III-A_VC_RXD_Image_resolution.html"
+      }
     },
     {
       "brand": "Canon",
