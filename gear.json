@@ -1,6 +1,36 @@
 {
   "version": 1,
   "updated": "2026-12-20",
+  "sharpnessScale": {
+    "source": "lenstip",
+    "basis": "mtf50 / decent",
+    "grades": [
+      {
+        "name": "Outstanding",
+        "min": 2.0
+      },
+      {
+        "name": "Excellent",
+        "min": 1.8
+      },
+      {
+        "name": "Very Good",
+        "min": 1.6
+      },
+      {
+        "name": "Good",
+        "min": 1.4
+      },
+      {
+        "name": "Average",
+        "min": 1.2
+      },
+      {
+        "name": "Bad",
+        "min": 0
+      }
+    ]
+  },
   "cameras": [
     {
       "brand": "Sony",
@@ -370,7 +400,17 @@
       "mount": "sonyE",
       "minMm": 16.0,
       "maxMm": 35.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 16.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/654.4-Lens_review-Sony_FE_16-35_mm_f_2.8_GM_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -402,7 +442,16 @@
       "mount": "sonyE",
       "minMm": 20.0,
       "maxMm": 70.0,
-      "apWide": 4.0
+      "apWide": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/643.4-Lens_review-Sony_FE_20-70_mm_f_4_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -410,7 +459,16 @@
       "mount": "sonyE",
       "minMm": 24.0,
       "maxMm": 105.0,
-      "apWide": 4.0
+      "apWide": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 60.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/642.4-Lens_review-Sony_FE_24-105_mm_f_4_G_OSS_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -427,7 +485,16 @@
       "mount": "sonyE",
       "minMm": 70.0,
       "maxMm": 200.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 80.0,
+        "decent": 40.0,
+        "focalMm": 135.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/617.4-Lens_review-Sony_FE_70-200_mm_f_2.8_GM_OSS_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -435,7 +502,16 @@
       "mount": "sonyE",
       "minMm": 70.0,
       "maxMm": 200.0,
-      "apWide": 4.0
+      "apWide": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 67.5,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/651.4-Lens_review-Sony_FE_70-200_mm_f_4_Macro_G_OSS_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -461,14 +537,32 @@
       "minMm": 200.0,
       "maxMm": 600.0,
       "apWide": 5.6,
-      "apTele": 6.3
+      "apTele": 6.3,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 52.5,
+        "decent": 40.0,
+        "focalMm": 600.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/690.4-Lens_review-Sony_FE_200-600_mm_f_5.6-6.3_G_OSS_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 20mm F1.8 G",
       "mount": "sonyE",
       "minMm": 20.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 83.7,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 20.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/629.4-Lens_review-Sony_FE_20_mm_f_1.8_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -482,35 +576,81 @@
       "name": "FE 35mm F1.4 GM",
       "mount": "sonyE",
       "minMm": 35.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 79.7,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 35.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/598.4-Lens_review-Sony_FE_35_mm_f_1.4_GM_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 35mm F1.8",
       "mount": "sonyE",
       "minMm": 35.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 35.0,
+        "approx": true,
+        "camera": "Sony A7R II",
+        "url": "https://www.lenstip.com/593.4-Lens_review-Sony_FE_35_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 40mm F2.5 G",
       "mount": "sonyE",
       "minMm": 40.0,
-      "apWide": 2.5
+      "apWide": 2.5,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 75.0,
+        "decent": 40.0,
+        "focalMm": 40.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://lenstip.com/602.4-Lens_review-Sony_FE_40_mm_f_2.5_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 50mm F1.2 GM",
       "mount": "sonyE",
       "minMm": 50.0,
-      "apWide": 1.2
+      "apWide": 1.2,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 79.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 50.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/601.4-Lens_review-Sony_FE_50_mm_f_1.2_GM_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 50mm F1.4 GM",
       "mount": "sonyE",
       "minMm": 50.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 90.9,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 50.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/645.4-Lens_review-Sony_FE_50_mm_f_1.4_GM_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -524,28 +664,65 @@
       "name": "FE 50mm F2.5 G",
       "mount": "sonyE",
       "minMm": 50.0,
-      "apWide": 2.5
+      "apWide": 2.5,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 76.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 50.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/605.4-Lens_review-Sony_FE_50_mm_f_2.5_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 85mm F1.4 GM II",
       "mount": "sonyE",
       "minMm": 85.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 85.8,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 85.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/674.4-Lens_review-Sony_FE_85_mm_f_1.4_GM_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 85mm F1.8",
       "mount": "sonyE",
       "minMm": 85.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 66.5,
+        "decent": 40.0,
+        "fNumber": 5.6,
+        "focalMm": 85.0,
+        "camera": "Sony A7R II",
+        "url": "https://www.lenstip.com/557.4-Lens_review-Sony_FE_85_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
       "name": "FE 90mm F2.8 Macro G OSS",
       "mount": "sonyE",
       "minMm": 90.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 90.0,
+        "approx": true,
+        "camera": "Sony A7R II",
+        "url": "https://www.lenstip.com/561.4-Lens_review-Sony_FE_90_mm_f_2.8_Macro_G_OSS_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -559,7 +736,17 @@
       "name": "FE 135mm F1.8 GM",
       "mount": "sonyE",
       "minMm": 135.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 80.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 135.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/635.4-Lens_review-__Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -589,7 +776,17 @@
       "mount": "sonyE",
       "minMm": 28.0,
       "maxMm": 70.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 28.0,
+        "approx": true,
+        "camera": "Sony A7R IIIa",
+        "url": "https://www.lenstip.com/688.4-Lens_review-Sigma_C_28-70_mm_f_2.8_DG_DN_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -604,7 +801,16 @@
       "mount": "sonyE",
       "minMm": 28.0,
       "maxMm": 75.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 80.0,
+        "decent": 40.0,
+        "focalMm": 50.0,
+        "approx": true,
+        "camera": "Sony A7R II/IIIa",
+        "url": "https://www.lenstip.com/661.4-Lens_review-Tamron_28-75_mm_f_2.8_Di_III_VXD_G2_Image_resolution.html"
+      }
     },
     {
       "brand": "Tamron",
@@ -638,7 +844,16 @@
       "mount": "sonyE",
       "minMm": 50.0,
       "maxMm": 150.0,
-      "apWide": 2.0
+      "apWide": 2.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 85.7,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 100.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/693.4-Lens_review-Sony_FE_50-150_mm_f_2_GM_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -656,7 +871,17 @@
       "minMm": 400.0,
       "maxMm": 800.0,
       "apWide": 6.3,
-      "apTele": 8.0
+      "apTele": 8.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 55.0,
+        "decent": 40.0,
+        "fNumber": 8.0,
+        "focalMm": 400.0,
+        "approx": true,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/697.4-Lens_review-Sony_FE_400-800_mm_f_6.3-8_G_OSS_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -672,14 +897,32 @@
       "name": "35mm F1.4 DG II Art (E)",
       "mount": "sonyE",
       "minMm": 35.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 83.6,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 35.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/727.4-Lens_review-Sigma_A_35_mm_f_1.4_DG_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
       "name": "85mm F1.2 DG Art (E)",
       "mount": "sonyE",
       "minMm": 85.0,
-      "apWide": 1.2
+      "apWide": 1.2,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 90.4,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 85.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/735.4-Lens_review-Sigma_A_85_mm_f_1.2_DG_Image_resolution.html"
+      }
     },
     {
       "brand": "Tamron",
@@ -717,7 +960,16 @@
       "name": "AF 55mm F1.8 EVO (E)",
       "mount": "sonyE",
       "minMm": 55.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 85.7,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 55.0,
+        "camera": "Sony A7R IIIa",
+        "url": "https://www.lenstip.com/728.4-Lens_review-Viltrox_AF_55_mm_f_1.8_EVO_Image_resolution.html"
+      }
     },
     {
       "brand": "Zeiss",
@@ -834,7 +1086,17 @@
       "minMm": 10.0,
       "maxMm": 20.0,
       "apWide": 4.0,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 73.0,
+        "decent": 40.0,
+        "fNumber": 4.0,
+        "focalMm": 10.0,
+        "approx": true,
+        "camera": "Sony A7R III (APS-C)",
+        "url": "https://www.lenstip.com/632.4-Lens_review-Sony_E_PZ_10-20_mm_f_4_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -861,7 +1123,16 @@
       "mount": "sonyE",
       "minMm": 11.0,
       "apWide": 1.8,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 82.1,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 11.0,
+        "camera": "Sony A7R III (APS-C)",
+        "url": "https://www.lenstip.com/631.4-Lens_review-Sony_E_11_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Sony",
@@ -869,7 +1140,17 @@
       "mount": "sonyE",
       "minMm": 15.0,
       "apWide": 1.4,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 80.0,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 15.0,
+        "approx": true,
+        "camera": "Sony A7R III (APS-C)",
+        "url": "https://www.lenstip.com/630.4-Lens_review-Sony_E_15_mm_f_1.4_G_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -886,7 +1167,16 @@
       "mount": "sonyE",
       "minMm": 30.0,
       "apWide": 1.4,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 83.8,
+        "decent": 44.5,
+        "fNumber": 2.8,
+        "focalMm": 30.0,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/477.4-Lens_review-Sigma_C_30_mm_f_1.4_DC_DN_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -894,7 +1184,15 @@
       "mount": "sonyE",
       "minMm": 56.0,
       "apWide": 1.4,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 82.4,
+        "decent": 40.0,
+        "focalMm": 56.0,
+        "camera": "Sony A7R II (APS-C)",
+        "url": "https://www.lenstip.com/550.4-Lens_review-Sigma_C_56_mm_f_1.4_DC_DN_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -902,7 +1200,16 @@
       "mount": "sonyE",
       "minMm": 12.0,
       "apWide": 1.4,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 86.6,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 12.0,
+        "camera": "Sony A7R IIIa (APS-C)",
+        "url": "https://www.lenstip.com/709.4-Lens_review-Sigma_C_12_mm_f_1.4_DC_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -944,7 +1251,15 @@
       "minMm": 17.0,
       "maxMm": 70.0,
       "apWide": 2.8,
-      "cropOnly": true
+      "cropOnly": true,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 81.0,
+        "decent": 40.0,
+        "focalMm": 70.0,
+        "camera": "Sony A7R II/III (APS-C)",
+        "url": "https://www.lenstip.com/625.4-Lens_review-Tamron_17-70_mm_f_2.8_Di_III-A_VC_RXD_Image_resolution.html"
+      }
     },
     {
       "brand": "Canon",
@@ -1193,7 +1508,16 @@
       "mount": "nikonZ",
       "minMm": 14.0,
       "maxMm": 30.0,
-      "apWide": 4.0
+      "apWide": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 65.0,
+        "decent": 43.0,
+        "fNumber": 8.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/599.4-Lens_review-Nikon_Nikkor_Z_14-30_mm_f_4_S_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
@@ -1201,7 +1525,16 @@
       "mount": "nikonZ",
       "minMm": 24.0,
       "maxMm": 70.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 43.0,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/591.4-Lens_review-Nikon_Nikkor_Z_24-70_mm_f_2.8_S_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
@@ -1217,7 +1550,16 @@
       "mount": "nikonZ",
       "minMm": 28.0,
       "maxMm": 75.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 79.5,
+        "decent": 42.0,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/658.4-Lens_review-Nikon_Nikkor_Z_28-75_mm_f_2.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
@@ -1250,7 +1592,17 @@
       "mount": "nikonZ",
       "minMm": 70.0,
       "maxMm": 200.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 80.0,
+        "decent": 42.0,
+        "fNumber": 2.8,
+        "focalMm": 70.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/616.4-Lens_review-Nikon_Nikkor_Z_70-200_mm_f_2.8_VR_S_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
@@ -1268,77 +1620,181 @@
       "minMm": 180.0,
       "maxMm": 600.0,
       "apWide": 5.6,
-      "apTele": 6.3
+      "apTele": 6.3,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 67.0,
+        "decent": 41.0,
+        "fNumber": 5.6,
+        "focalMm": 180.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/695.4-Lens_review-Nikon_Nikkor_Z_180-600_mm_f_5.6-6.3_VR_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
       "name": "Z 26mm f/2.8",
       "mount": "nikonZ",
       "minMm": 26.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 78.0,
+        "decent": 42.0,
+        "fNumber": 2.8,
+        "focalMm": 26.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/649.4-Lens_review-Nikon_Nikkor_Z_26_mm_f_2.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
       "name": "Z 28mm f/2.8",
       "mount": "nikonZ",
       "minMm": 28.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 75.0,
+        "decent": 42.0,
+        "fNumber": 5.6,
+        "focalMm": 28.0,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/624.4-Lens_review-Nikon_Nikkor_Z_28_mm_f_2.8_(SE)_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
       "name": "Z 35mm f/1.4",
       "mount": "nikonZ",
       "minMm": 35.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 72.0,
+        "decent": 42.0,
+        "focalMm": 35.0,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/679.4-Lens_review-Nikon_Nikkor_Z_35_mm_f_1.4__Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
       "name": "Z 35mm f/1.8 S",
       "mount": "nikonZ",
       "minMm": 35.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 82.0,
+        "decent": 43.0,
+        "fNumber": 4.0,
+        "focalMm": 35.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/576.4-Lens_review-Nikon_Nikkor_Z_35_mm_f_1.8_S_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
       "name": "Z 40mm f/2",
       "mount": "nikonZ",
       "minMm": 40.0,
-      "apWide": 2.0
+      "apWide": 2.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 75.3,
+        "decent": 42.0,
+        "fNumber": 5.6,
+        "focalMm": 40.0,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/620.4-Lens_review-Nikon_Nikkor_Z_40_mm_f_2.0_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
       "name": "Z 50mm f/1.2 S",
       "mount": "nikonZ",
       "minMm": 50.0,
-      "apWide": 1.2
+      "apWide": 1.2,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 80.0,
+        "decent": 42.0,
+        "fNumber": 4.0,
+        "focalMm": 50.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/609.4-Lens_review-Nikon_Nikkor_Z_50_mm_f_1.2_S_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
       "name": "Z 50mm f/1.4",
       "mount": "nikonZ",
       "minMm": 50.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 81.5,
+        "decent": 42.0,
+        "fNumber": 4.0,
+        "focalMm": 50.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/677.4-Lens_review-Nikon_Nikkor_Z_50_mm_f_1.4__Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
       "name": "Z 50mm f/1.8 S",
       "mount": "nikonZ",
       "minMm": 50.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 83.7,
+        "decent": 43.0,
+        "fNumber": 4.0,
+        "focalMm": 50.0,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/577.4-Lens_review-Nikon_Nikkor_Z_50_mm_f_1.8_S_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
       "name": "Z MC 50mm f/2.8",
       "mount": "nikonZ",
       "minMm": 50.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 76.0,
+        "decent": 42.0,
+        "focalMm": 50.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/612.4-Lens_review-Nikon_Nikkor_Z_MC_50_mm_f_2.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
       "name": "Z 85mm f/1.8 S",
       "mount": "nikonZ",
       "minMm": 85.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 82.5,
+        "decent": 43.0,
+        "fNumber": 4.0,
+        "focalMm": 85.0,
+        "approx": true,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/579.4-Lens_review-Nikon_Nikkor_Z_85_mm_f_1.8_S_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
@@ -1352,7 +1808,16 @@
       "name": "Z 135mm f/1.8 S Plena",
       "mount": "nikonZ",
       "minMm": 135.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 93.5,
+        "decent": 42.0,
+        "fNumber": 4.0,
+        "focalMm": 135.0,
+        "camera": "Nikon Z7",
+        "url": "https://www.lenstip.com/691.4-Lens_review-Nikon_Nikkor_Z_135_mm_f_1.8_S_Plena_Image_resolution.html"
+      }
     },
     {
       "brand": "Nikon",
@@ -1417,7 +1882,17 @@
       "minMm": 15.0,
       "maxMm": 45.0,
       "apWide": 3.5,
-      "apTele": 5.6
+      "apTele": 5.6,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 79.5,
+        "decent": 44.5,
+        "fNumber": 3.5,
+        "focalMm": 15.0,
+        "approx": true,
+        "camera": "Fujifilm X-T2",
+        "url": "https://www.lenstip.com/552.4-Lens_review-Fujifilm_Fujinon_XC_15-45_mm_f_3.5-5.6_OIS_PZ_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
@@ -1434,7 +1909,16 @@
       "minMm": 16.0,
       "maxMm": 50.0,
       "apWide": 2.8,
-      "apTele": 4.8
+      "apTele": 4.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 86.5,
+        "decent": 44.5,
+        "focalMm": 16.0,
+        "approx": true,
+        "camera": "Fujifilm X-T2",
+        "url": "https://www.lenstip.com/684.4-Lens_review-Fujifilm_Fujinon_XF_16-50_mm_f_2.8-4.8_R_LM_WR_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
@@ -1451,7 +1935,16 @@
       "minMm": 18.0,
       "maxMm": 55.0,
       "apWide": 2.8,
-      "apTele": 4.0
+      "apTele": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 59.0,
+        "decent": 39.5,
+        "fNumber": 8.0,
+        "approx": true,
+        "camera": "Fujifilm X-E1",
+        "url": "https://www.lenstip.com/383.4-Lens_review-Fujifilm_Fujinon_XF_18-55_mm_f_2.8-4_OIS_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
@@ -1459,7 +1952,16 @@
       "mount": "fujiX",
       "minMm": 16.0,
       "maxMm": 80.0,
-      "apWide": 4.0
+      "apWide": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 72.0,
+        "decent": 44.5,
+        "fNumber": 5.6,
+        "focalMm": 16.0,
+        "camera": "Fujifilm X-T2",
+        "url": "https://www.lenstip.com/571.4-Lens_review-Fujifilm_Fujinon_XF_16-80_mm_f_4_R_OIS_WR_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
@@ -1475,7 +1977,16 @@
       "mount": "fujiX",
       "minMm": 50.0,
       "maxMm": 140.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 72.0,
+        "decent": 42.5,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Fujifilm X-E1",
+        "url": "https://www.lenstip.com/421.4-Lens_review-Fujifilm_Fujinon_XF_50-140_mm_f_2.8_R_LM_OIS_WR__Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
@@ -1491,21 +2002,50 @@
       "name": "XF 18mm F1.4 R LM WR",
       "mount": "fujiX",
       "minMm": 18.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 93.5,
+        "decent": 44.5,
+        "fNumber": 2.8,
+        "focalMm": 18.0,
+        "camera": "Fujifilm X-T2",
+        "url": "https://www.lenstip.com/611.4-Lens_review-Fujifilm_Fujinon_XF_18_mm_f_1.4_R_LM_WR_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
       "name": "XF 23mm F1.4 R LM WR",
       "mount": "fujiX",
       "minMm": 23.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 82.0,
+        "decent": 44.5,
+        "fNumber": 4.0,
+        "focalMm": 23.0,
+        "approx": true,
+        "camera": "Fujifilm X-T2",
+        "url": "https://www.lenstip.com/628.4-Lens_review-Fujifilm_Fujinon_XF_23_mm_f_1.4_R_LM_WR_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
       "name": "XF 23mm F2 R WR",
       "mount": "fujiX",
       "minMm": 23.0,
-      "apWide": 2.0
+      "apWide": 2.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 73.5,
+        "decent": 42.5,
+        "fNumber": 4.0,
+        "focalMm": 23.0,
+        "approx": true,
+        "camera": "Fujifilm X-E1",
+        "url": "https://www.lenstip.com/489.4-Lens_review-Fujifilm_Fujinon_XF_23_mm_f_2_R_WR_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
@@ -1526,42 +2066,99 @@
       "name": "XF 33mm F1.4 R LM WR",
       "mount": "fujiX",
       "minMm": 33.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 79.0,
+        "decent": 44.5,
+        "fNumber": 4.0,
+        "focalMm": 33.0,
+        "approx": true,
+        "camera": "Fujifilm X-T2",
+        "url": "https://www.lenstip.com/622.4-Lens_review-Fujifilm_Fujinon_XF_33_mm_f_1.4_R_LM_WR_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
       "name": "XF 35mm F2 R WR",
       "mount": "fujiX",
       "minMm": 35.0,
-      "apWide": 2.0
+      "apWide": 2.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 77.0,
+        "decent": 42.5,
+        "fNumber": 4.0,
+        "focalMm": 35.0,
+        "approx": true,
+        "camera": "Fujifilm X-E1",
+        "url": "https://www.lenstip.com/456.4-Lens_review-Fujifilm_Fujinon_XF_35_mm_f_2_R_WR_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
       "name": "XF 50mm F2 R WR",
       "mount": "fujiX",
       "minMm": 50.0,
-      "apWide": 2.0
+      "apWide": 2.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 81.0,
+        "decent": 42.5,
+        "fNumber": 2.8,
+        "focalMm": 50.0,
+        "camera": "Fujifilm X-E1",
+        "url": "https://www.lenstip.com/499.4-Lens_review-Fujifilm_Fujinon_XF_50_mm_f_2_R_WR_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
       "name": "XF 56mm F1.2 R WR",
       "mount": "fujiX",
       "minMm": 56.0,
-      "apWide": 1.2
+      "apWide": 1.2,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 92.8,
+        "decent": 44.5,
+        "fNumber": 2.8,
+        "focalMm": 56.0,
+        "camera": "Fujifilm X-T2",
+        "url": "https://www.lenstip.com/647.4-Lens_review-Fujifilm_Fujinon_XF_56_mm_f_1.2_R_WR_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
       "name": "XF 80mm F2.8 R LM OIS WR Macro",
       "mount": "fujiX",
       "minMm": 80.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 82.0,
+        "decent": 44.5,
+        "fNumber": 4.0,
+        "focalMm": 80.0,
+        "approx": true,
+        "camera": "Fujifilm X-T2",
+        "url": "https://www.lenstip.com/519.4-Lens_review-Fujifilm_Fujinon_XF_80_mm_f_2.8_LM_OIS_WR_Macro_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
       "name": "XF 90mm F2 R LM WR",
       "mount": "fujiX",
       "minMm": 90.0,
-      "apWide": 2.0
+      "apWide": 2.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 78.5,
+        "decent": 42.5,
+        "fNumber": 2.8,
+        "focalMm": 90.0,
+        "camera": "Fujifilm X-E1",
+        "url": "https://www.lenstip.com/446.4-Lens_review-Fujifilm_Fujinon_XF_90_mm_f_2_R_LM_WR_Image_resolution.html"
+      }
     },
     {
       "brand": "Fujifilm",
@@ -1584,7 +2181,15 @@
       "mount": "fujiX",
       "minMm": 17.0,
       "maxMm": 70.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 81.0,
+        "decent": 40.0,
+        "focalMm": 70.0,
+        "camera": "Sony A7R II/III (APS-C)",
+        "url": "https://www.lenstip.com/625.4-Lens_review-Tamron_17-70_mm_f_2.8_Di_III-A_VC_RXD_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -1764,7 +2369,16 @@
       "name": "LUMIX S 18mm F1.8",
       "mount": "lMount",
       "minMm": 18.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 69.1,
+        "decent": 41.0,
+        "fNumber": 4.0,
+        "focalMm": 18.0,
+        "camera": "Panasonic S1R II",
+        "url": "https://www.lenstip.com/714.4-Lens_review-Panasonic_Lumix_S_18_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Panasonic",
@@ -1785,21 +2399,48 @@
       "name": "LUMIX S 50mm F1.8",
       "mount": "lMount",
       "minMm": 50.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 67.7,
+        "decent": 41.0,
+        "fNumber": 4.0,
+        "focalMm": 50.0,
+        "camera": "Panasonic S1R II",
+        "url": "https://www.lenstip.com/702.4-Lens_review-Panasonic_Lumix_S_50_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Panasonic",
       "name": "LUMIX S 85mm F1.8",
       "mount": "lMount",
       "minMm": 85.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 41.0,
+        "focalMm": 85.0,
+        "approx": true,
+        "camera": "Panasonic S1R II",
+        "url": "https://www.lenstip.com/707.4-Lens_review-Panasonic_Lumix_S_85_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "Panasonic",
       "name": "LUMIX S 100mm F2.8 MACRO",
       "mount": "lMount",
       "minMm": 100.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 41.0,
+        "focalMm": 100.0,
+        "approx": true,
+        "camera": "Panasonic S1R II",
+        "url": "https://www.lenstip.com/732.4-Lens_review-Panasonic_Lumix_S_100_mm_f_2.8_Macro_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -1815,7 +2456,17 @@
       "mount": "lMount",
       "minMm": 28.0,
       "maxMm": 70.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 28.0,
+        "approx": true,
+        "camera": "Sony A7R IIIa",
+        "url": "https://www.lenstip.com/688.4-Lens_review-Sigma_C_28-70_mm_f_2.8_DG_DN_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
@@ -1838,14 +2489,32 @@
       "name": "35mm F1.4 DG II Art (L)",
       "mount": "lMount",
       "minMm": 35.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 83.6,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 35.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/727.4-Lens_review-Sigma_A_35_mm_f_1.4_DG_II_Image_resolution.html"
+      }
     },
     {
       "brand": "Sigma",
       "name": "85mm F1.2 DG Art (L)",
       "mount": "lMount",
       "minMm": 85.0,
-      "apWide": 1.2
+      "apWide": 1.2,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 90.4,
+        "decent": 40.0,
+        "fNumber": 2.8,
+        "focalMm": 85.0,
+        "camera": "Sony A7R II/III",
+        "url": "https://www.lenstip.com/735.4-Lens_review-Sigma_A_85_mm_f_1.2_DG_Image_resolution.html"
+      }
     },
     {
       "brand": "Panasonic",
@@ -1886,28 +2555,66 @@
       "name": "LEICA DG SUMMILUX 9mm F1.7",
       "mount": "mft",
       "minMm": 9.0,
-      "apWide": 1.7
+      "apWide": 1.7,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 84.0,
+        "decent": 49.0,
+        "fNumber": 4.0,
+        "focalMm": 9.0,
+        "approx": true,
+        "camera": "Olympus OM-D E-M5 II",
+        "url": "https://www.lenstip.com/641.4-Lens_review-Panasonic_Leica_DG_Summilux_9_mm_f_1.7_ASPH_Image_resolution.html"
+      }
     },
     {
       "brand": "Panasonic",
       "name": "LEICA DG SUMMILUX 15mm F1.7",
       "mount": "mft",
       "minMm": 15.0,
-      "apWide": 1.7
+      "apWide": 1.7,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 45.0,
+        "fNumber": 4.0,
+        "focalMm": 15.0,
+        "approx": true,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/412.4-Lens_review-Panasonic_Leica_DG_Summilux_15_mm_f_1.7_ASPH_Image_resolution.html"
+      }
     },
     {
       "brand": "Panasonic",
       "name": "LUMIX G 25mm F1.7",
       "mount": "mft",
       "minMm": 25.0,
-      "apWide": 1.7
+      "apWide": 1.7,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 70.0,
+        "decent": 44.5,
+        "focalMm": 25.0,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/468.4-Lens_review-Panasonic_Lumix_G_25_mm_f_1.7_ASPH._Image_resolution.html"
+      }
     },
     {
       "brand": "Panasonic",
       "name": "LUMIX G 42.5mm F1.7",
       "mount": "mft",
       "minMm": 42.5,
-      "apWide": 1.7
+      "apWide": 1.7,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 77.5,
+        "decent": 45.0,
+        "fNumber": 2.8,
+        "focalMm": 42.5,
+        "approx": true,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/440.4-Lens_review-Panasonic_G_42.5_mm_f_1.7_ASPH._POWER_O.I.S._Image_resolution.html"
+      }
     },
     {
       "brand": "OM System",
@@ -1923,7 +2630,16 @@
       "mount": "mft",
       "minMm": 12.0,
       "maxMm": 45.0,
-      "apWide": 4.0
+      "apWide": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 85.0,
+        "decent": 49.0,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Olympus OM-D E-M5 II",
+        "url": "https://www.lenstip.com/584.4-Lens_review-Olympus_M.Zuiko_Digital_ED_12-45_mm_f_4.0_PRO_Image_resolution.html"
+      }
     },
     {
       "brand": "OM System",
@@ -1931,7 +2647,17 @@
       "mount": "mft",
       "minMm": 12.0,
       "maxMm": 100.0,
-      "apWide": 4.0
+      "apWide": 4.0,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 82.0,
+        "decent": 44.5,
+        "fNumber": 4.0,
+        "focalMm": 12.0,
+        "approx": true,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/497.4-Lens_review-Olympus_M.Zuiko_Digital_ED_12-100_mm_f_4_IS_PRO_Image_resolution.html"
+      }
     },
     {
       "brand": "OM System",
@@ -1948,7 +2674,16 @@
       "mount": "mft",
       "minMm": 40.0,
       "maxMm": 150.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 79.5,
+        "decent": 44.5,
+        "fNumber": 4.0,
+        "approx": true,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/479.4-Lens_review-Olympus_M.Zuiko_Digital_40-150_mm_f_2.8_ED_PRO_Image_resolution.html"
+      }
     },
     {
       "brand": "OM System",
@@ -1963,49 +2698,114 @@
       "name": "M.ZUIKO 20mm F1.4 PRO",
       "mount": "mft",
       "minMm": 20.0,
-      "apWide": 1.4
+      "apWide": 1.4,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 84.5,
+        "decent": 49.0,
+        "fNumber": 4.0,
+        "focalMm": 20.0,
+        "approx": true,
+        "camera": "Olympus OM-D E-M5 II",
+        "url": "https://www.lenstip.com/623.4-Lens_review-OM_System_M.Zuiko_Digital_20_mm_f_1.4_PRO_Image_resolution.html"
+      }
     },
     {
       "brand": "OM System",
       "name": "M.ZUIKO 25mm F1.8",
       "mount": "mft",
       "minMm": 25.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 74.0,
+        "decent": 44.5,
+        "focalMm": 25.0,
+        "approx": true,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/401.4-Lens_review-Olympus_M.Zuiko_Digital_25_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "OM System",
       "name": "M.ZUIKO 25mm F1.2 PRO",
       "mount": "mft",
       "minMm": 25.0,
-      "apWide": 1.2
+      "apWide": 1.2,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 74.0,
+        "decent": 44.5,
+        "fNumber": 2.8,
+        "focalMm": 25.0,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/495.4-Lens_review-Olympus_M.Zuiko_Digital_ED_25_mm_f_1.2_PRO_Image_resolution.html"
+      }
     },
     {
       "brand": "OM System",
       "name": "M.ZUIKO 45mm F1.8",
       "mount": "mft",
       "minMm": 45.0,
-      "apWide": 1.8
+      "apWide": 1.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 75.0,
+        "decent": 44.0,
+        "focalMm": 45.0,
+        "approx": true,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/316.4-Lens_review-Olympus_M.Zuiko_Digital_45_mm_f_1.8_Image_resolution.html"
+      }
     },
     {
       "brand": "OM System",
       "name": "M.ZUIKO 45mm F1.2 PRO",
       "mount": "mft",
       "minMm": 45.0,
-      "apWide": 1.2
+      "apWide": 1.2,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 96.3,
+        "decent": 49.0,
+        "fNumber": 2.8,
+        "focalMm": 45.0,
+        "camera": "Olympus OM-D E-M5 II",
+        "url": "https://www.lenstip.com/524.4-Lens_review-Olympus_M.Zuiko_Digital_ED_45_mm_f_1.2_PRO_Image_resolution.html"
+      }
     },
     {
       "brand": "OM System",
       "name": "M.ZUIKO 60mm F2.8 Macro",
       "mount": "mft",
       "minMm": 60.0,
-      "apWide": 2.8
+      "apWide": 2.8,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 81.0,
+        "decent": 41.0,
+        "fNumber": 4.0,
+        "focalMm": 60.0,
+        "camera": "Olympus E-PL1",
+        "url": "https://www.lenstip.com/356.4-Lens_review-Olympus_M.Zuiko_Digital_60_mm_f_2.8_ED_Macro_Image_resolution.html"
+      }
     },
     {
       "brand": "OM System",
       "name": "M.ZUIKO 90mm F3.5 Macro IS PRO",
       "mount": "mft",
       "minMm": 90.0,
-      "apWide": 3.5
+      "apWide": 3.5,
+      "sharpness": {
+        "source": "lenstip",
+        "mtf50": 79.5,
+        "decent": 49.0,
+        "fNumber": 5.6,
+        "focalMm": 90.0,
+        "approx": true,
+        "camera": "Olympus OM-D E-M5 II",
+        "url": "https://www.lenstip.com/644.4-Lens_review-OM_System_M.Zuiko_Digital_ED_90_mm_f_3.5_Macro_IS_PRO_Image_resolution.html"
+      }
     }
   ]
 }
