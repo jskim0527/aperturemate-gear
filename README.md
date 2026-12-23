@@ -57,6 +57,27 @@ https://raw.githubusercontent.com/jskim0527/aperturemate-gear/main/gear.json
 | Average | 1.2 이상 | 48 이상 |
 | Bad | 그 아래 | |
 
+## 조리개·초점거리별 등급
+
+렌즈 항목에 `grades` 를 넣으면 앱이 추천값과 장비 카드에 그 조리개·초점거리의 등급을 보여 줍니다. 지금 값은 sonyalpha.blog 리뷰의 등급을 정리한 엑셀(Sony Lenses Sharpness 2025.08)에서 옮겼습니다.
+
+```json
+"grades": {
+  "source": "sonyalpha.blog",
+  "points": [
+    { "focalMm": 20,
+      "center": { "4": "Excellent", "5.6": "Outstanding", "8": "Excellent" },
+      "edge":   { "4": "Good", "5.6": "Very Good", "8": "Very Good" } }
+  ]
+}
+```
+
+- `points`: 잰 초점거리마다 한 개. 단렌즈는 하나
+- `center` / `edge`: 화면 가운데 / 가장자리 등급. 칸 이름은 맨 위 `gradeColumns` 의 열 이름(`1.4` = F1.2·F1.4, `2` = F1.8·F2, `2.8`, `4`, `5.6`, `8`, `11`, `16` = F14·F16)
+- 등급: `Outstanding`, `Excellent`, `Very Good`, `Good`, `Average`, `Bad`. 원본에 "Avg / Good"처럼 두 등급 사이로 적힌 칸은 낮은 쪽을 넣었습니다
+- 앱은 고른 초점거리에 가장 가까운 줄을 쓰고, 그 조리개 칸이 비었으면 가장 가까운 칸을 씁니다
+- 엑셀에만 있던 소니 E 마운트 렌즈 279개도 `lenses` 에 더했습니다. 초점거리와 개방 조리개는 렌즈 이름에서 읽었고(T 값만 적힌 시네 렌즈는 그 값), 텔레컨버터를 끼운 초점거리의 등급은 뺐습니다. 이름이 헷갈리는 35-150mm 두 개(탐론·삼양)는 넣지 않았습니다
+
 잘못된 항목이 하나라도 있으면 앱은 받은 목록 전체를 쓰지 않고 지금 목록을 그대로 둡니다.
 
 전체 목록은 앱 저장소에서 `dart run tool/export_gear.dart` 로 다시 만들 수 있습니다.
